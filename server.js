@@ -1,0 +1,12 @@
+const express = require("express")
+const connectToDb = require("./configs/mongo.configs")
+const productRouter = require("./routes/routes")
+const userRouter = require("./routes/userRoutes")
+const app = express()
+app.use(express.json())
+connectToDb()
+app.use("/products",productRouter)
+app.use("/users",userRouter)
+app.listen(3000,()=>{
+    console.log("port start")
+})
