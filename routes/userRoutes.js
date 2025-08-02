@@ -10,4 +10,7 @@ res.send(200).json({msg:"new user added","newUser":addUser})
    res.send(500).json({msg:"something wrong"})
 }
 })
+
+
+
 module.exports=userRouter
